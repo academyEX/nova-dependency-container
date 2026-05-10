@@ -264,7 +264,7 @@ class DependencyContainer extends Field
      * @param             $attribute
      * @param null        $requestAttribute
      */
-    public function fillInto(NovaRequest $request, $model, $attribute, $requestAttribute = null)
+    public function fillInto(NovaRequest $request, object $model, string $attribute, ?string $requestAttribute = null)
     {
         $callbacks = [];
 
